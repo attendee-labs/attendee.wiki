@@ -44,12 +44,6 @@ If Phase 1 demonstrates strong user adoption and engagement, develop a full nati
 - Batch operations for multiple meetings
 - Custom branding and dedicated support
 
-## Benefits for Make.com Users
-- **No-code meeting automation**: Enable users to build sophisticated meeting workflows without technical expertise
-- **Universal meeting platform support**: Works across Zoom, Google Meet, and Microsoft Teams
-- **Cost-effective**: Open-source foundation reduces integration costs compared to proprietary solutions
-- **Developer-friendly**: Well-documented REST API ensures reliable integration
-
 ## Technical Requirements
 - Attendee API key 
 - Platform-specific credentials (Zoom, Google Meet, etc.)
