@@ -3,9 +3,10 @@
 ## Why do this? 
 Being listed in [Make.com](http://make.com/)’s app directory could help build credibility, as it offers a level of trust and validation.
 Additional benefits:
-	1.	Massive distribution – Gain access to [Make.com](http://make.com/)’s automation-focused user base
-	2.	Shorter sales cycle – Users discover Attendee organically through the marketplace
-	3.	Lower customer acquisition cost – [Make.com](http://make.com/) handles discovery and initial user education
+
+1. Massive distribution – Gain access to [Make.com](http://make.com/)’s automation-focused user base
+1. Shorter sales cycle – Users discover Attendee organically through the marketplace
+1. Lower customer acquisition cost – [Make.com](http://make.com/) handles discovery and initial user education
 
 ## Proposed Integration
 
